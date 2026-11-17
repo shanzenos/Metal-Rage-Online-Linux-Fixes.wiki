@@ -5,7 +5,7 @@ This Wiki will compile documentation regarding the Metal Rage Online Game client
 # Index
 
 ## Client Patch Breakdown
-* [Required Patches](WIP)
+* [Required Patches](https://github.com/shanzenos/Metal-Rage-Online-Linux-Fixes/wiki/Required-Patches)
 
 ## References & Tools
 * [Client Archive](https://archive.org/details/metal-rage-online-client)
